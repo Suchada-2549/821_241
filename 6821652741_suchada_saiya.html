@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สม้ครสมาชิก</title>
+</head>
+<body>
+    <h1>สมัครสมาชิก</h1>
+    <form>
+        <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <p>
+                <label>ชื่อ</label><br>
+                <input type="text" id="username" name="username">
+
+            </p>
+            <p>
+                <label>นามสกุล</label><br>
+                <input type="text" id="lastname" name="lastname">
+            </p>
+            <p>
+                <label for="เพศ">เพศ</label><br>
+                <select id="เพศ" name="เพศ" required>
+                    <option>-- กรุณาเลือกเพศ --</option>
+                    <option value="male">ชาย</option>
+                    <option value="female">หญิง</option>
+                    <option value="other">อื่นๆ</option>
+
+                </select>
+            </p>
+          <p>
+            <label for="birthday">วันเกิด</label><br>
+            <input type="date" id="birthday" name="birthday" min="1950-01-01" max="2010-12-31">
+          </p>
+          <p>
+            <input type="radio" id="card" name="type" value="card" checked>
+            <label for="card">หมายเลขบัตรประชาชน</label>
+
+            <input type="radio" id="passport" name="type" value="passport" style="margin-left: 15px;">
+            <label for="passport">เลขที่หนังสือเดินทาง</label>
+        
+          </p>
+          <p>
+            <input type="text" id="number" name="number"  >
+          </p>
+          <p>
+            <label for="phone">หมายเลขโทรศัพท์</label><br>
+            <input type="tel" id="phone" name="phone"
+            pattern="0[0-9]{9}" title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+        </p>
+        <p>    
+            <label for="address">ที่อยู่(บ้านเลขที่,อาคาร,ถนน,ซอย,ตำบล/แขวง)</label><br>
+            <input type="text" id="address" name="address"style="width: 500px; height: 60px;"> 
+        </p>
+        <p>
+            <button type="submit">ถัดไป</button>
+            <button type="reset">ยกเลิก</button>
+        </p>
+          
+    </fieldset>
+        </fieldset>
+    </form>
+</body>
+</html
